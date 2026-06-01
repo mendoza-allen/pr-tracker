@@ -1,7 +1,7 @@
 // Background service worker
 // Periodically refreshes PR data and sends notifications for new PRs
 
-chrome.alarms.create('refresh-prs', { periodInMinutes: 5 });
+chrome.alarms.create('refresh-prs', { periodInMinutes: 60 });
 
 chrome.alarms.onAlarm.addListener(async (alarm) => {
   if (alarm.name === 'refresh-prs') {
