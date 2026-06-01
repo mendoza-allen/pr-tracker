@@ -15,7 +15,7 @@ track PRs yeah
 1. Click the extension icon in your toolbar
 2. Click the ⚙ settings icon
 3. Enter your GitHub username
-4. Create a Personal Access Token with repo scope and paste it in
+4. Create a Personal Access Token (fine-grained token) under C-FO. Add ONLY read pull requests permission
 5. Hit Save & Connect
 
 
