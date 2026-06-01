@@ -1,7 +1,14 @@
 # pr-tracker
-track PRs yeah
+Simple PR tracking extension for Chrome.
 
-## how to use
+Full specs:
+1. Lists all your PRs across all repositories (draft & active)
+2. Lists all PRs that requests your review
+3. Filters PR age by 30d >
+4. Auto refresh every 60 minutes
+5. Manual refresh enabled
+
+## How To Use
 
 ### Install the extension:
 
@@ -17,14 +24,3 @@ track PRs yeah
 3. Enter your GitHub username
 4. Create a Personal Access Token (fine-grained token) under C-FO. Add ONLY read pull requests permission
 5. Hit Save & Connect
-
-
-## What it does:
-
-1. 3 folders — My PRs (authored), Assigned to Me, Review Requested — each collapsible Arc-style
-2. Filter tabs at the top to focus on one category
-3. Search bar to filter by title, repo, or PR number
-4. Auto-refresh every 5 minutes in the background
-5. Badge on the icon shows count of review-requested PRs
-6. Notifications when new PRs appear
-7. Click any PR to open it directly in GitHub
